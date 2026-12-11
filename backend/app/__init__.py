@@ -1,0 +1,1 @@
+# Krishna AI Companion Backend
